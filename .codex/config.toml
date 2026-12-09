@@ -1,0 +1,8 @@
+# Project config for Codex in this repo.
+# The main session is the Planner (see AGENTS.md), so it runs on GPT-6.2 Astra at high effort.
+model = "gpt-6.2-astra"
+model_reasoning_effort = "high"
+
+[agents]
+# Planner may run up to 4 implementers at once (only on tasks whose files don't overlap).
+max_threads = 4
